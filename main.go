@@ -15,6 +15,10 @@ type Contact struct {
 	Email string
 }
 
+func (c Contact) Display() {
+	fmt.Printf("ID: %d | Nom: %s | Email: %s\n", c.ID, c.Name, c.Email)
+}
+
 var contacts = map[int]Contact{}
 
 func addContact(id int, name, email string) error {
@@ -31,8 +35,8 @@ func listContacts() {
 		return
 	}
 	fmt.Println("Liste des contacts:")
-	for id, c := range contacts {
-		fmt.Printf(" - ID: %d | Nom: %s | Email: %s\n", id, c.Name, c.Email)
+	for _, c := range contacts {
+		c.Display()
 	}
 }
 
