@@ -37,5 +37,10 @@ go run . -add-id 1 -add-name "Mathis" -add-email "mathis@example.com"
 ### Compilation
 
 ```bash
-go build -o mini-crm main.go
+go build -o ./bin/crm ./cmd/crm
+```
+
+use bin :
+```bash
+./bin/cmd
 ```
